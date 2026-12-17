@@ -1,21 +1,32 @@
-# 04 D1：AST 文本、DOT 与 SVG 可视化
+# 05 A2：DFA、最小化与词法规则表
 
-负责人：D；前置阶段：03 (C1)。
+负责人：A；必须先完成阶段 04。
 
-## 本阶段文件
+这是基于已有代码的阶段整合与学习材料，请如实登记来源，不补造历史作者或日期。
 
-- `minic/astviz.py`
+## 本包文件
 
-## 验证方式
+- `ccgen/dfa.py`
+- `ccgen/lexspec.py`
+- `rules/minic.lex`
+- `tests/test_regex.py`
+- `tests/test_lexgen.py`
 
-在仓库根目录执行：
+## 本人验证
 
-```bash
-docker compose run --rm -T compiler stage 4
-# 或本机 Python：
-python3 scripts/stage_check.py 4
+在目标仓库根目录执行：
+
+```powershell
+docker compose run --rm -T compiler stage 5
 ```
 
-预期末尾输出 `STAGE 04: PASS`。
+预期末尾为 `STAGE 05: PASS`。Docker 镜像初次由 A 构建；依赖未变无需每包重建。
 
-本轮职责、接口与说明见 `doc/team/D.md`。
+本轮职责、接口、追踪样例和问答见 `doc/team/A.md`。
+
+## 提交建议
+
+先拉取上一位成员的提交，确认工作区干净；应用本包、理解并验证后再由 A 本人提交。
+建议说明：`A2: DFA、最小化与词法规则表（基于既有实现整合）`。不自动设置 Git 身份、不自动提交。
+
+B3 后前端完整可用，C3 后编译器完整可用，D3 做全量测试；早期阶段只验证自己的能力。
