@@ -1,20 +1,21 @@
-# 03 C1：变量作用域与语义检查
+# 04 D1：AST 文本、DOT 与 SVG 可视化
 
-负责人：C；必须先完成阶段 02。
+负责人：D；前置阶段：03 (C1)。
 
-## 本包文件
+## 本阶段文件
 
-- `minic/__init__.py`
-- `minic/semantic.py`
+- `minic/astviz.py`
 
-## 本人验证
+## 验证方式
 
-在目标仓库根目录执行：
+在仓库根目录执行：
 
-```powershell
-docker compose run --rm -T compiler stage 3
+```bash
+docker compose run --rm -T compiler stage 4
+# 或本机 Python：
+python3 scripts/stage_check.py 4
 ```
 
-预期末尾为 `STAGE 03: PASS`。Docker 镜像初次由 A 构建；依赖未变无需每包重建。
+预期末尾输出 `STAGE 04: PASS`。
 
-本轮职责、接口、追踪样例和问答见 `doc/team/C.md`。
+本轮职责、接口与说明见 `doc/team/D.md`。
