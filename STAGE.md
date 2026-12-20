@@ -1,35 +1,35 @@
-# 10 B3：语法分析器生成与构造报告
+# 11 C3：编译器驱动与 clang 后端集成
 
-负责人：B；必须先完成阶段 09。
-
-这是基于已有代码的阶段整合与学习材料，请如实登记来源，不补造历史作者或日期。
+负责人：C；必须先完成阶段 10。
 
 ## 本包文件
 
-- `ccgen/__main__.py`
-- `ccgen/report.py`
-- `ccgen/templates/parser_template.py`
-- `rules/minic.grammar`
-- `tests/support.py`
-- `tests/test_ccgen_cli.py`
-- `tests/test_parsegen.py`
-- `tests/test_report.py`
+- `minic/__main__.py`
+- `minic/backend.py`
+- `minic/diagnostics.py`
+- `minic/frontend.py`
+- `scripts/demo.sh`
+- `tests/test_backend.py`
+- `tests/test_irgen.py`
+- `tests/test_semantic.py`
+- `tests/test_minic_frontend.py`
+- `examples/demo.mc`
 
 ## 本人验证
 
 在目标仓库根目录执行：
 
 ```powershell
-docker compose run --rm -T compiler stage 10
+docker compose run --rm -T compiler stage 11
 ```
 
-预期末尾为 `STAGE 10: PASS`。Docker 镜像初次由 A 构建；依赖未变无需每包重建。
+预期末尾为 `STAGE 11: PASS`。Docker 镜像初次由 A 构建；依赖未变无需每包重建。
 
-本轮职责、接口、追踪样例和问答见 `doc/team/B.md`。
+本轮职责、接口、追踪样例和问答见 `doc/team/C.md`。
 
 ## 提交建议
 
-先拉取上一位成员的提交，确认工作区干净；应用本包、理解并验证后再由 B 本人提交。
-建议说明：`B3: 语法分析器生成与构造报告（基于既有实现整合）`。不自动设置 Git 身份、不自动提交。
+先拉取上一位成员的提交，确认工作区干净；应用本包、理解并验证后再由 C 本人提交。
+建议说明：`C3: 编译器驱动与 clang 后端集成（基于既有实现整合）`。不自动设置 Git 身份、不自动提交。
 
 B3 后前端完整可用，C3 后编译器完整可用，D3 做全量测试；早期阶段只验证自己的能力。
